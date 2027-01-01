@@ -9182,7 +9182,7 @@ to:RuleAddition_FR_12 a owl:NamedIndividual,
     to:ruleText "French alphabet. Each letter name has a fixed Thai rendering independent of its phonological context."@en .
 
 <https://w3id.org/transonto/kg/all> a owl:Ontology ;
-    dcterms:description "Merged knowledge graph for all three transliteration language KGs: German (180 entries, Rule_DE_01–31), French (92 entries, Add_FR_01–14), English (297 entries, Rule_EN_01–12). Total: 572 LexicalEntry, 564 BenchmarkItem, 13583 combined triples (with transonto.ttl)."@en ;
+    dcterms:description "Merged knowledge graph for all three transliteration language KGs: German (180 entries, Rule_DE_01–31), French (92 entries, Add_FR_01–14), English (297 entries, Rule_EN_01–12). Total: 569 ABox LexicalEntry, 564 BenchmarkItem, 13651 combined triples (with transonto.ttl)."@en ;
     dcterms:title "RoyalSocietyTransKG — All Languages"@en ;
     owl:imports <https://w3id.org/transonto/1.0>,
         <https://w3id.org/transonto/kg/de>,

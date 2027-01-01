@@ -1,6 +1,6 @@
-# TransOnto v1.0.0 + RoyalSocietyTransKG v1.0.0
+# TransOnto + RoyalSocietyTransKG v1.0.1 (release candidate)
 
-**First public release** — 2026-06-13
+Corrected release package based on the existing public main branch. Original v1.0.0 tag preserved. See [erratum](release/ERRATUM_v1.0.0.md).
 
 ---
 
@@ -33,7 +33,7 @@ An OWL 2 ontology for representing prescriptive transliteration standards and th
 | ------------------------------ | ---------: |
 | Ontology (`transonto.ttl`)     |        887 |
 | Knowledge Graph (`kg_all.ttl`) |     12,899 |
-| **Combined Graph**             | **13,677** |
+| **Combined Graph**             | **13,651** |
 
 > Combined graph size is computed after RDF graph merging and duplicate triple elimination.
 
@@ -45,7 +45,7 @@ An OWL 2 ontology for representing prescriptive transliteration standards and th
 | Lexical Entries     | 569 (DE 180 · FR 92 · EN 297) |
 | Benchmark Items     |                           564 |
 | Gold Labels         |                           564 |
-| Rules (DE + EN)     |                            43 |
+| Rules (EN, ABox)   |                            12 |
 | Rule Additions (FR) |                            14 |
 | Rule Ambiguities    |                             7 |
 | Expert Decisions    |                            11 |
@@ -86,7 +86,7 @@ German evaluation is represented by ontology individual `EvalResult_DE_2025` and
 | German   |             35 | CRL-4     |
 | French   |            104 | CRL-5     |
 
-Formula:
+Reference formula (stored readiness scores are not derived afresh from counts in this package):
 
 ```text
 ReadinessScore = |Additions| + 2×|Ambiguities| + |Decisions|
@@ -136,7 +136,7 @@ g.parse("ontology/transonto.ttl", format="turtle")
 g.parse("kg/kg_all.ttl", format="turtle")
 
 print(len(g))
-# 13677
+# 13651
 ```
 
 ---
@@ -155,4 +155,4 @@ print(len(g))
 
 **License:** CC BY 4.0
 
-**Zenodo DOI:** To be assigned
+**DOI:** Not assigned; cite the exact GitHub release or commit.

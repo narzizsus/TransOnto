@@ -1,9 +1,8 @@
 cff-version: 1.2.0
-message: "Please cite the exact commit or archived release used. The main branch differs from the original v1.0.0 tag; see release/ERRATUM_v1.0.0.md."
+message: "If you use TransOnto or RoyalSocietyTransKG, please cite as below."
 type: dataset
 title: "TransOnto v1.0 + RoyalSocietyTransKG v1.0"
-version: "1.0.0"
-date-released: "2026-06-13"
+version: "1.0.1"
 
 abstract: >
   TransOnto is an OWL 2 ontology for representing prescriptive

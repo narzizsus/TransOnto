@@ -2,7 +2,7 @@
 
 # RoyalSocietyTransKG — Knowledge Graph Statistics
 
-Generated: 2026-06-15
+Revalidated: 2027-01-01 (v1.0.1 candidate)
 
 Source files (authoritative):
 
@@ -23,7 +23,7 @@ All counts derived directly from these files using rdflib. No values carried for
 | `transonto.ttl`  | Turtle   | PASS   |     887 |
 | `transonto.owl`  | RDF/XML  | PASS   |     887 |
 
-Both serializations yield identical triple counts. Ontology IRI and version IRI are consistent across both files.
+Both serializations yield isomorphic graphs after correction of two RDF/XML property identifiers. Ontology IRI and version IRI are consistent across both files.
 
 ### Ontology Identity
 
@@ -62,7 +62,7 @@ Both serializations yield identical triple counts. Ontology IRI and version IRI 
 | EvaluationResult           |     2 |
 | **Total**                  |**98** |
 
-Note: Rules (43), RuleAdditions (14), RuleAmbiguities (7), ExpertDecisions (11), and EvaluationResults (2) are represented as named individuals in the ontology. The 31 German rules and all French rule additions are ontology-level individuals only. English rules and the English ABox benchmark data co-exist in both layers.
+Note: Rules (43), RuleAdditions (14), RuleAmbiguities (7), ExpertDecisions (11), and EvaluationResults (2) are represented as named individuals in the ontology. The 31 German rules are ontology-level only; French rule additions and English rules also occur in the ABox. English rules and the English ABox benchmark data co-exist in both layers.
 
 ---
 
@@ -229,7 +229,7 @@ For all benchmark reporting and publication statistics, use the ABox (KG) counts
 
 | Check                                  | Result |
 | -------------------------------------- | ------ |
-| TTL and OWL triple counts match        | PASS (887 = 887) |
+| TTL and OWL graph isomorphism          | PASS (887 = 887; isomorphic) |
 | Ontology IRI consistent across formats | PASS   |
 | Version IRI consistent across formats  | PASS   |
 | hasGoldLabel triples match GoldLabel count | PASS (564 = 564) |

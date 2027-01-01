@@ -75,7 +75,7 @@
     <rdfs:label xml:lang="en">Decision: regional r-variants accepted</rdfs:label>
     <to:decisionJustification xml:lang="en">Both ร and รา accepted as variants for initial r; prefer ร in formal text.</to:decisionJustification>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/transonto#exemptifiesRule">
+  <rdf:Description rdf:about="https://w3id.org/transonto#exemplifiesRule">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:label xml:lang="en">exemplifies rule</rdfs:label>
     <rdfs:label xml:lang="th">แสดงตัวอย่างกฎ</rdfs:label>
@@ -91,7 +91,7 @@
     <to:appliedToLanguage rdf:resource="https://w3id.org/transonto#German"/>
     <to:ruleText xml:lang="en">Letters that are not pronounced (e.g. silent h in certain positions) are not represented in the Thai transliteration.</to:ruleText>
   </rdf:Description>
-  <rdf:Description rdf:about="https://w3id.org/transonto#madByExpert">
+  <rdf:Description rdf:about="https://w3id.org/transonto#madeByExpert">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
     <rdfs:label xml:lang="en">made by expert</rdfs:label>
     <rdfs:label xml:lang="th">จัดทำโดยผู้เชี่ยวชาญ</rdfs:label>
@@ -796,7 +796,7 @@
     <to:sourceForm>Schulze</to:sourceForm>
     <to:fromSourceLanguage rdf:resource="https://w3id.org/transonto#German"/>
     <to:hasThaiForm rdf:resource="https://w3id.org/transonto#Thai_Schulze"/>
-    <to:exemptifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_15"/>
+    <to:exemplifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_15"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/transonto#Rule_DE_21">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -831,8 +831,8 @@
     <to:ipa>[Smit]</to:ipa>
     <to:fromSourceLanguage rdf:resource="https://w3id.org/transonto#German"/>
     <to:hasThaiForm rdf:resource="https://w3id.org/transonto#Thai_Schmidt"/>
-    <to:exemptifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_05"/>
-    <to:exemptifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_15"/>
+    <to:exemplifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_05"/>
+    <to:exemplifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_15"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/transonto#Rule_DE_31">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -950,7 +950,7 @@
     <to:sourceForm>Frankfurt am Main</to:sourceForm>
     <to:fromSourceLanguage rdf:resource="https://w3id.org/transonto#German"/>
     <to:hasThaiForm rdf:resource="https://w3id.org/transonto#Thai_Frankfurt"/>
-    <to:exemptifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_31"/>
+    <to:exemplifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_31"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/transonto#Rule_DE_30">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#NamedIndividual"/>
@@ -979,8 +979,8 @@
     <to:fromSourceLanguage rdf:resource="https://w3id.org/transonto#German"/>
     <to:hasThaiForm rdf:resource="https://w3id.org/transonto#Thai_Mueller_1"/>
     <to:hasThaiForm rdf:resource="https://w3id.org/transonto#Thai_Mueller_2"/>
-    <to:exemptifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_08"/>
-    <to:exemptifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_09"/>
+    <to:exemplifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_08"/>
+    <to:exemplifiesRule rdf:resource="https://w3id.org/transonto#Rule_DE_09"/>
   </rdf:Description>
   <rdf:Description rdf:about="https://w3id.org/transonto#RuleAmbiguity">
     <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>

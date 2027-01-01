@@ -6,6 +6,14 @@ The format follows Keep a Changelog and Semantic Versioning.
 
 ---
 
+# [1.0.1] - Unreleased
+
+- Prepare a corrected release snapshot from the subsequently updated public main branch; the original v1.0.0 tag is unchanged.
+- Correct citation and graph counts (13,651 merged triples), distinguish ABox from ontology-level rules, and omit unassigned DOI and unverified paper citation.
+- Correct two RDF/XML property identifiers to match the canonical Turtle graph: `exemplifiesRule` and `madeByExpert`.
+- Correct the combined KG description; no benchmark assertions changed relative to the base main commit.
+- Revalidate all seven SPARQL queries and graph consistency; see release validation record.
+
 # [1.0.0] - 2026-06-13
 
 First public release.
@@ -96,7 +104,7 @@ Files:
 | ------------------------------ | ------: |
 | Ontology (`transonto.ttl`)     |     887 |
 | Knowledge Graph (`kg_all.ttl`) |  12,899 |
-| Combined Graph                 |  13,677 |
+| Combined Graph                 |  13,651 |
 
 Combined graph count is computed after RDF graph merging and duplicate triple elimination.
 

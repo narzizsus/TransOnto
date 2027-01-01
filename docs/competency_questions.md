@@ -43,7 +43,7 @@ Expected: มุลเลอร์ (preferred=true), มุลเลอร์ (p
 
 ```sparql
 SELECT ?sourceForm ?thaiScript WHERE {
-  ?entry to:exemptifiesRule to:Rule_DE_07 ;
+  ?entry to:exemplifiesRule to:Rule_DE_07 ;
          to:sourceForm ?sourceForm ;
          to:hasThaiForm ?tf .
   ?tf to:thaiScript ?thaiScript ;

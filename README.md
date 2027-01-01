@@ -1,6 +1,6 @@
 # TransOnto v1.0 and RoyalSocietyTransKG v1.0
 
-> **Erratum for the archived v1.0.0 release:** the original tag contains outdated author/DOI metadata and an incomplete Turtle ontology. This main-branch snapshot differs from the archive. See [the erratum](release/ERRATUM_v1.0.0.md); cite the commit actually used, not the old archive as if it were identical to main.
+**Package v1.0.1 (release candidate).** The original v1.0.0 tag remains available for provenance. Its generated archives contain obsolete citation metadata and a placeholder Turtle ontology; see [erratum](release/ERRATUM_v1.0.0.md).
 
 **TransOnto** is an OWL 2 ontology for representing prescriptive transliteration standards and their computational formalization.
 
@@ -181,7 +181,7 @@ Documented in ontology individual:
 EvalResult_DE_2025
 ```
 
-German evaluation is not instantiated as an ABox `EvaluationResult`.
+German evaluation is not instantiated as an ABox `EvaluationResult`. French has benchmark items but no system evaluation result in these files.
 
 ---
 
@@ -189,7 +189,7 @@ German evaluation is not instantiated as an ABox `EvaluationResult`.
 
 CRL measures how readily a transliteration guideline can be transformed into an executable computational system.
 
-Formula:
+Reference formula (stored readiness values are not reproduced by the simple graph-instance counts; see CRL documentation):
 
 ```text
 ReadinessScore = |Additions| + 2×|Ambiguities| + |Decisions|
@@ -278,7 +278,7 @@ See `LICENSE`.
 
 # Citation
 
-For dataset attribution see [CITATION.cff](CITATION.cff). Cite the exact commit or release artifact used. No DOI is assigned.
+For dataset citation, use [CITATION.cff](CITATION.cff) and the exact release tag or commit used. No DOI has been assigned. Do not use the provisional conference citation from earlier documentation.
 
 ---
 

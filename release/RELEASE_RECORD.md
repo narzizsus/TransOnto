@@ -1,6 +1,6 @@
 # RELEASE_RECORD.md
 
-**Immutable release record — do not edit after Zenodo DOI is assigned.**
+**Release candidate record — final date and tag to be assigned at publication.**
 
 ---
 
@@ -8,14 +8,14 @@
 
 | Item          | Value                                            |
 | ------------- | ------------------------------------------------ |
-| Release name  | TransOnto v1.0.0 and RoyalSocietyTransKG v1.0.0   |
-| Version       | 1.0.0                                            |
-| Release date  | 2026-06-15                                       |
+| Release name  | TransOnto + RoyalSocietyTransKG v1.0.1 (package)   |
+| Version       | 1.0.1                                            |
+| Release date  | Pending publication                                       |
 | Ontology IRI  | `https://w3id.org/transonto`                     |
 | Version IRI   | `https://w3id.org/transonto/1.0`                 |
 | License       | CC BY 4.0                                        |
-| Zenodo DOI    | *[fill via POST_DOI_UPDATE.sh]*                  |
-| Git tag       | v1.0.0                                           |
+| DOI           | Not assigned                  |
+| Git tag       | v1.0.1 (proposed)                                           |
 
 ---
 
@@ -33,7 +33,7 @@ All statistics in this record are derived directly from these three files using 
 
 ## Canonical Metrics
 
-Authoritative reference for all downstream citations, including the project paper, README, GitHub Release Notes, and Zenodo metadata.
+Authoritative reference for all downstream citations, including README, citation metadata, and GitHub Release Notes.
 
 ### Ontology Metrics (`transonto.ttl`)
 
@@ -111,19 +111,19 @@ The German evaluation result is represented as an ontology-level named individua
 
 ## CRL Assignments
 
-CRL (Computational Readiness Level) scores are recorded in the ontology. The readiness score is computed as:
+CRL and readiness scores below are the values stored in the ontology. The reference formula is:
 
 ```
 ReadinessScore = |Additions| + 2×|Ambiguities| + |Decisions|
 ```
 
-| Language | Additions | Ambiguities | Decisions | ReadinessScore | CRL |
-| -------- | --------: | ----------: | --------: | -------------: | --- |
-| English  |         0 |           4 |         4 |             12 | CRL-3 |
-| German   |         0 |           0 |         4 |              4 | CRL-4 |
-| French   |        14 |           3 |         3 |             23 | CRL-5 |
+| Language | Stored ReadinessScore | Final CRL |
+| -------- | --------------------: | --------- |
+| English  | 35 | CRL-3 |
+| German   | 35 | CRL-4 |
+| French   | 104 | CRL-5 |
 
-Note: CRL scores are recorded directly in the ontology as `crlScore` datatype property values on Language individuals. The ReadinessScore formula above is provided for reference; the definitive CRL assignment is the `crlScore` value in `transonto.ttl`.
+Note: CRL scores are recorded on ComputationalReadinessLevel individuals, linked from Language individuals. The formula is a reference; the stored scores are not reproduced from simple ABox counts. The original assessment inputs require separate documentation.
 
 ### CRL Scale
 
@@ -151,7 +151,7 @@ Note: CRL scores are recorded directly in the ontology as `crlScore` datatype pr
 
 | Check                                      | Result                    |
 | ------------------------------------------ | ------------------------- |
-| TTL and OWL triple counts match            | PASS (887 = 887)          |
+| TTL and OWL graph isomorphism            | PASS (887 = 887; isomorphic)          |
 | Ontology IRI consistent across formats     | PASS                      |
 | Version IRI consistent across formats      | PASS                      |
 | `hasGoldLabel` triples match GoldLabel count | PASS (564 = 564)        |
@@ -204,18 +204,16 @@ kg/kg_all.ttl
 
 **Release Candidate**
 
-All three supplied artifacts parse without error. Ontology IRI, version IRI, and triple counts are consistent across both serializations. All ABox individual counts have been verified by direct SPARQL-equivalent enumeration over the graph. The release is suitable for Zenodo submission once the DOI post-update script is executed and the W3ID redirect is registered.
+All six RDF artifacts parse without error. Turtle and RDF/XML ontology graphs are isomorphic. See VALIDATION_v1.0.1.md for the reproducible audit. Benchmark-data clearance confirmed by the repository owner on 2027-01-01. Publication remains pending the final tag/date.
 
 ---
 
 ## Post-Release Checklist
 
-- [ ] Run `bash POST_DOI_UPDATE.sh 10.5281/zenodo.XXXXXXX`
 - [ ] Register W3ID redirect at `https://w3id.org/transonto`
-- [ ] Update camera-ready paper with final DOI
-- [ ] Confirm CC BY 4.0 compatibility for all benchmark data
-- [ ] Verify SPARQL competency queries against merged graph
+- [x] Repository owner confirmed benchmark-data clearance (2027-01-01)
+- [x] Verify SPARQL queries execute against merged graph
 
 ---
 
-*This file must not be modified after the Zenodo DOI is assigned and release metadata are finalized.*
+*Freeze this record when the corrected release is published.*

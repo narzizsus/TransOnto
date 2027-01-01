@@ -28,7 +28,7 @@ Higher CRL score = less computationally ready = more expert intervention require
 
 ### English  CRL-3
 
-**ReadinessScore:** 35 (0 additions + 2×12 ambiguities/decisions = 35)
+**ReadinessScore (stored):** 35
 
 **Evidence:**
 - English orthography is highly irregular; same grapheme maps to multiple phonemes
@@ -41,7 +41,7 @@ Higher CRL score = less computationally ready = more expert intervention require
 
 ### German  CRL-4
 
-**ReadinessScore:** 35 (0 additions + 2×7 ambiguities + 11 decisions = 35)
+**ReadinessScore (stored):** 35
 
 Expert upward adjustment from CRL-3 to CRL-4 because two of the ambiguities (r-coloring and final devoicing) each affect broad vocabulary categories, generating systematic cross-item failures beyond what the score alone suggests.
 
@@ -56,7 +56,7 @@ Expert upward adjustment from CRL-3 to CRL-4 because two of the ambiguities (r-c
 
 ### French  CRL-5
 
-**ReadinessScore:** 104 (14 additions + 2×7 ambiguities shared context + 11 decisions = 104)
+**ReadinessScore (stored):** 104
 
 ReadinessScore of 104 exceeds the CRL-5 threshold (>70).
 
@@ -88,7 +88,7 @@ to:German
 
 The `to:crlScore` property uses the paper-standard scale: **1=CRL-1 (directly executable), 5=CRL-5 (requires most expert intervention)**. This is the inverse of the old scale.
 
-The `to:readinessScore` property stores the formula-derived value. Final CRL assignments incorporate expert judgment and may differ from the raw score.
+The `to:readinessScore` property stores the supplied assessment value. The arithmetic breakdown for the stored values was not reproducible from the released instance counts and must be documented separately. Final CRL assignments incorporate expert judgment and may differ from the raw score.
 
 Query all CRL scores and readiness scores: `sparql/UC3_crl.rq`
 
