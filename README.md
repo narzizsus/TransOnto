@@ -1,10 +1,12 @@
 # TransOnto v1.0 and RoyalSocietyTransKG v1.0
 
+> **Erratum for the archived v1.0.0 release:** the original tag contains outdated author/DOI metadata and an incomplete Turtle ontology. This main-branch snapshot differs from the archive. See [the erratum](release/ERRATUM_v1.0.0.md); cite the commit actually used, not the old archive as if it were identical to main.
+
 **TransOnto** is an OWL 2 ontology for representing prescriptive transliteration standards and their computational formalization.
 
 **RoyalSocietyTransKG** is a multilingual knowledge graph instantiated from TransOnto using the Royal Society of Thailand transliteration guidelines for German, French, and English.
 
-> Associated paper: *TransOnto: An Ontology and Knowledge Graph for Formalizing Prescriptive Multilingual Transliteration Standards* (IJCKG 2026).
+
 
 ---
 
@@ -126,7 +128,7 @@ It contains benchmark data, transliteration examples, ambiguities, expert decisi
 | ------------------------------ | ------: |
 | Ontology (`transonto.ttl`)     |     887 |
 | Knowledge Graph (`kg_all.ttl`) |  12,899 |
-| Combined Graph                 |  13,677 |
+| Combined Graph                 |  13,651 |
 
 The combined graph count is computed after RDF graph merging and duplicate triple elimination.
 
@@ -142,7 +144,7 @@ The following statistics use `kg_all.ttl` as the authoritative source.
 | Lexical Entries     |   569 |
 | Benchmark Items     |   564 |
 | Gold Labels         |   564 |
-| Rules (DE + EN)     |    43 |
+| Rules (EN, ABox)   |    12 |
 | Rule Additions (FR) |    14 |
 | Rule Ambiguities    |     7 |
 | Expert Decisions    |    11 |
@@ -252,7 +254,7 @@ print(len(g))
 Expected output:
 
 ```text
-13677
+13651
 ```
 
 ## Apache Jena
@@ -276,13 +278,7 @@ See `LICENSE`.
 
 # Citation
 
-```bibtex
-@inproceedings{transonto2026,
-  title={TransOnto: An Ontology and Knowledge Graph for Formalizing Prescriptive Multilingual Transliteration Standards},
-  booktitle={Proceedings of the International Joint Conference on Knowledge Graphs},
-  year={2026}
-}
-```
+For dataset attribution see [CITATION.cff](CITATION.cff). Cite the exact commit or release artifact used. No DOI is assigned.
 
 ---
 
