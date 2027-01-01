@@ -1,4 +1,4 @@
-# Release candidate validation (2027-01-01)
+# Release validation (2027-01-01)
 
 Base public main commit: `94eb1e4ef33c53b4f65a980da698b9161318bdd9`.
 Original v1.0.0 tag: `9bb987281e6670c85ba9f46f8526de78bb31a52e` (unchanged).
@@ -33,7 +33,7 @@ All seven executed and returned rows. UC3 stored values EN 3/35, DE 4/35, FR 5/1
 
 Reproduce: `python tests/validate_release.py` (install RDFLib). Citation CFF 1.2.0 schema validation passed via cffconvert.
 
-Benchmark-data clearance confirmed by the repository owner on 2027-01-01; release date/tag remain pending. No Zenodo DOI is required.
+Benchmark-data clearance confirmed by the repository owner on 2027-01-01; release date 2027-01-01, tag v1.0.1. No Zenodo DOI is required.
 
 ## RDF artifact SHA-256 hashes
 

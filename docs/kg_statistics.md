@@ -2,7 +2,7 @@
 
 # RoyalSocietyTransKG — Knowledge Graph Statistics
 
-Revalidated: 2027-01-01 (v1.0.1 candidate)
+Revalidated: 2027-01-01 (v1.0.1)
 
 Source files (authoritative):
 

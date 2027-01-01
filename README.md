@@ -1,6 +1,6 @@
 # TransOnto v1.0 and RoyalSocietyTransKG v1.0
 
-**Package v1.0.1 (release candidate).** The original v1.0.0 tag remains available for provenance. Its generated archives contain obsolete citation metadata and a placeholder Turtle ontology; see [erratum](release/ERRATUM_v1.0.0.md).
+**Package [v1.0.1](https://github.com/narzizsus/TransOnto/releases/tag/v1.0.1).** The original v1.0.0 tag remains available for provenance. Its generated archives contain obsolete citation metadata and a placeholder Turtle ontology; see [erratum](release/ERRATUM_v1.0.0.md).
 
 **TransOnto** is an OWL 2 ontology for representing prescriptive transliteration standards and their computational formalization.
 

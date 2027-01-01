@@ -1,6 +1,6 @@
 # RELEASE_RECORD.md
 
-**Release candidate record — final date and tag to be assigned at publication.**
+**Version-pinned release record.**
 
 ---
 
@@ -10,12 +10,12 @@
 | ------------- | ------------------------------------------------ |
 | Release name  | TransOnto + RoyalSocietyTransKG v1.0.1 (package)   |
 | Version       | 1.0.1                                            |
-| Release date  | Pending publication                                       |
+| Release date  | 2027-01-01                                       |
 | Ontology IRI  | `https://w3id.org/transonto`                     |
 | Version IRI   | `https://w3id.org/transonto/1.0`                 |
 | License       | CC BY 4.0                                        |
 | DOI           | Not assigned                  |
-| Git tag       | v1.0.1 (proposed)                                           |
+| Git tag       | v1.0.1                                           |
 
 ---
 
@@ -202,9 +202,9 @@ kg/kg_all.ttl
 
 ## Release Status
 
-**Release Candidate**
+**Validated Release**
 
-All six RDF artifacts parse without error. Turtle and RDF/XML ontology graphs are isomorphic. See VALIDATION_v1.0.1.md for the reproducible audit. Benchmark-data clearance confirmed by the repository owner on 2027-01-01. Publication remains pending the final tag/date.
+All six RDF artifacts parse without error. Turtle and RDF/XML ontology graphs are isomorphic. See VALIDATION_v1.0.1.md for the reproducible audit. Benchmark-data clearance confirmed by the repository owner on 2027-01-01.
 
 ---
 
@@ -216,4 +216,4 @@ All six RDF artifacts parse without error. Turtle and RDF/XML ontology graphs ar
 
 ---
 
-*Freeze this record when the corrected release is published.*
+*This record is frozen with the v1.0.1 release.*

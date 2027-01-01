@@ -1,6 +1,6 @@
-# TransOnto + RoyalSocietyTransKG v1.0.1 (release candidate)
+# TransOnto + RoyalSocietyTransKG v1.0.1
 
-Corrected release package based on the existing public main branch. Original v1.0.0 tag preserved. See [erratum](release/ERRATUM_v1.0.0.md).
+Corrected release package (2027-01-01) based on the existing public main branch. Original v1.0.0 tag preserved. See [erratum](https://github.com/narzizsus/TransOnto/blob/v1.0.1/release/ERRATUM_v1.0.0.md).
 
 ---
 

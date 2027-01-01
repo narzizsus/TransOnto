@@ -8,4 +8,4 @@ Recommended citation for **the original archive**:
 
 Leenoi, D. (2026). *TransOnto v1.0 + RoyalSocietyTransKG v1.0* (Version 1.0.0) [Data set; original archived release]. GitHub. https://github.com/narzizsus/TransOnto/releases/tag/v1.0.0
 
-The corrected release candidate is package v1.0.1, with 887 ontology triples and 12,899 ABox triples (13,651 after union). It corrects the original packaging issue and two RDF/XML identifier spellings. Consult its validation record before use.
+The corrected release is package [v1.0.1](https://github.com/narzizsus/TransOnto/releases/tag/v1.0.1), with 887 ontology triples and 12,899 ABox triples (13,651 after union). It corrects the original packaging issue and two RDF/XML identifier spellings. Consult its validation record before use.

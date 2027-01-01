@@ -6,9 +6,9 @@ The format follows Keep a Changelog and Semantic Versioning.
 
 ---
 
-# [1.0.1] - Unreleased
+# [1.0.1] - 2027-01-01
 
-- Prepare a corrected release snapshot from the subsequently updated public main branch; the original v1.0.0 tag is unchanged.
+- Publish a corrected release snapshot from the subsequently updated public main branch; the original v1.0.0 tag is unchanged.
 - Correct citation and graph counts (13,651 merged triples), distinguish ABox from ontology-level rules, and omit unassigned DOI and unverified paper citation.
 - Correct two RDF/XML property identifiers to match the canonical Turtle graph: `exemplifiesRule` and `madeByExpert`.
 - Correct the combined KG description; no benchmark assertions changed relative to the base main commit.

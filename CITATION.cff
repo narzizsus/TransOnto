@@ -3,6 +3,7 @@ message: "If you use TransOnto or RoyalSocietyTransKG, please cite as below."
 type: dataset
 title: "TransOnto v1.0 + RoyalSocietyTransKG v1.0"
 version: "1.0.1"
+date-released: "2027-01-01"
 
 abstract: >
   TransOnto is an OWL 2 ontology for representing prescriptive
@@ -20,7 +21,7 @@ abstract: >
 
 license: "CC-BY-4.0"
 repository-code: "https://github.com/narzizsus/TransOnto"
-url: "https://github.com/narzizsus/TransOnto"
+url: "https://github.com/narzizsus/TransOnto/releases/tag/v1.0.1"
 
 authors:
   - family-names: "Leenoi"
